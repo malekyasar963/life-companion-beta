@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data: blob:; connect-src 'self' blob: data: https://brbdbmqctlljiryanjhv.supabase.co; worker-src 'self' blob:; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+<base href="/life-companion-beta/app/">
+<title>Life Companion</title>
+<meta name="description" content="Habits, goals, tasks and a diary in one calm app. Web app for iPhone and iPad. Free beta.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#a9d9d6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Life Companion">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="start.css">
+</head>
+<body>
+<div id="edges" aria-hidden="true"></div>
+<div id="wait" role="status">
+<img src="icons/icon-180.png" width="88" height="88" alt="">
+<b>Life Companion</b>
+<progress id="bar" aria-label="Loading"></progress>
+<p id="say">Opening. The first time takes a little longer.</p>
+<button id="again" type="button" hidden>Try again</button>
+</div>
+<noscript><p>Life Companion needs JavaScript. Please switch it on for this page.</p></noscript>
+<script src="boot.js"></script>
+</body>
+</html>

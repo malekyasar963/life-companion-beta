@@ -1,0 +1,18 @@
+{
+  "id": "/life-companion-beta/app/",
+  "name": "Life Companion",
+  "short_name": "Life Companion",
+  "description": "Habits, goals, tasks and a diary in one calm app.",
+  "lang": "en",
+  "start_url": "/life-companion-beta/app/",
+  "scope": "/life-companion-beta/app/",
+  "display": "standalone",
+  "background_color": "#a9d9d6",
+  "theme_color": "#a9d9d6",
+  "categories": ["lifestyle", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

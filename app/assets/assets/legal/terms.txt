@@ -1,0 +1,36 @@
+# Terms of use
+
+Life Companion beta. Last changed on 27 December 2026.
+
+## What this is
+
+Life Companion is a personal app for habits, goals, tasks, notes and a diary. This is a beta: a free test version. It may have faults, change, or stop. We will try to say so in good time, so that you can take your records with you.
+
+## Using it
+
+- You need to be 18 or over to make an account.
+- Your records are yours. We don’t claim any right to them.
+- Keep your password and your account code to yourself. If you lose both your devices and the code, nobody can open the locked copy, and a new password doesn’t change that.
+- The online part runs on free services. It can pause or be slow, while the app on your device goes on working.
+- Please keep your own backups of anything that matters to you.
+- Don’t try to get into other people’s accounts, disturb the service, or use it for anything against the law.
+
+## What it is not
+
+The app doesn’t give medical, psychological, legal or financial advice. That includes habits you want to leave behind, and everything Companion says. If you are unwell or in danger, please turn to a doctor or your local emergency number.
+
+## Companion
+
+Companion’s answers are made by a computer and can be wrong. Check anything important. The number of questions in a day is limited, so that everyone gets a share.
+
+## If something goes wrong
+
+The app is given as it is, without a promise that it always works or is free of faults. As far as the law allows, we aren’t responsible for losses that come from using this free beta. Nothing here takes away rights that the law gives you and that can’t be waived.
+
+## Ending it
+
+You can stop at any time: delete your account in the app and remove the app. We may close an account that harms others or the service.
+
+## Contact
+
+Write to {{mail}}, or from the app under You, Send feedback.

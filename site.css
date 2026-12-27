@@ -37,6 +37,7 @@ nav a { padding: 12px 4px; }
   display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 12px 28px;
   border-radius: 20px; background: #17132e; color: #fff; font-weight: 600; text-decoration: none;
 }
+[hidden] { display: none !important; }
 .btn.main { background: var(--lamp); color: #17132e; }
 .btn:hover { filter: brightness(1.07); }
 .phones { position: relative; align-self: end; height: 540px; }

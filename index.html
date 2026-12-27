@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
 <title>Life Companion beta</title>
-<meta name="description" content="Habits, goals, tasks and a diary in one calm app for Android and Windows. Free beta.">
+<meta name="description" content="Habits, goals, tasks and a diary in one calm app for Android, Windows, iPhone and iPad. Free beta.">
 <meta property="og:title" content="Life Companion beta">
-<meta property="og:description" content="Record what really happened. See what actually changed. Free for Android and Windows.">
+<meta property="og:description" content="Record what really happened. See what actually changed. Free for Android, Windows, iPhone and iPad.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://malekyasar963.github.io/life-companion-beta/img/icon.png">
 <meta name="theme-color" content="#1f5fd0">
@@ -27,10 +27,11 @@
       <h1>Record what really happened. See what actually changed.</h1>
       <p class="lead">Habits, goals, tasks, a calendar and a diary in one calm app. No streaks to lose, no scores, no guilt.</p>
       <div class="get">
-        <a class="btn main" id="android" href="download/LifeCompanionBeta-2.0.0-beta.1.apk" download>Download for Android</a>
-        <a class="btn" id="windows" href="download/LifeCompanionBeta-Setup-2.0.0-beta.1.exe" download>Download for Windows</a>
+        <a class="btn main" id="android" href="download/LifeCompanionBeta-2.0.0-beta.3.apk" download>Download for Android</a>
+        <a class="btn" id="windows" href="download/LifeCompanionBeta-Setup-2.0.0-beta.3.exe" download>Download for Windows</a>
+        <a class="btn" id="web" href="app/" hidden>Open Life Companion</a>
       </div>
-      <p class="fine" id="note">Free while it is a beta. Version 2.0.0-beta.1, 26 December 2026. No account needed to start.</p>
+      <p class="fine" id="note">Free while it is a beta. Version 2.0.0-beta.3, 27 December 2026. No account needed to start.</p>
     </div>
     <div class="phones" aria-hidden="true">
       <img src="img/journey.webp" width="780" height="1636" alt="">
@@ -82,7 +83,7 @@
       <article id="how-android">
         <h3>Android</h3>
         <ol>
-          <li><a href="download/LifeCompanionBeta-2.0.0-beta.1.apk" download>Download for Android</a> (77 MB).</li>
+          <li><a href="download/LifeCompanionBeta-2.0.0-beta.3.apk" download>Download for Android</a> (78 MB).</li>
           <li>Open the file. Android asks once whether your browser may install apps. Allow it, and switch it off again afterwards if you like.</li>
           <li>If Google Play Protect offers to scan the app, let it.</li>
           <li>Tap Install, then Open.</li>
@@ -92,7 +93,7 @@
       <article id="how-windows">
         <h3>Windows</h3>
         <ol>
-          <li><a href="download/LifeCompanionBeta-Setup-2.0.0-beta.1.exe" download>Download for Windows</a> (16 MB).</li>
+          <li><a href="download/LifeCompanionBeta-Setup-2.0.0-beta.3.exe" download>Download for Windows</a> (16 MB).</li>
           <li>Open the file. Windows may say “Windows protected your PC”, because this beta isn’t signed with a paid certificate.</li>
           <li>If the file came from this page, choose More info, then Run anyway.</li>
           <li>Follow the steps. No administrator password is needed.</li>
@@ -100,32 +101,71 @@
         <p class="fine">Needs a 64-bit Windows 10 or 11.</p>
       </article>
       <article id="how-other">
-        <h3>iPhone, iPad, Mac</h3>
-        <p>Not yet. Apple allows test versions only through its paid developer programme, and the beta hasn’t joined it.</p>
+        <h3>iPhone and iPad</h3>
+        <p><strong>Early testing.</strong> It has been tried in simulation, not yet on a real iPhone or iPad. Please start with made-up records.</p>
+        <ol>
+          <li><a href="app/">Open Life Companion</a> in Safari.</li>
+          <li>Tap the Share button: a square with an arrow pointing up. If you don’t see it, tap the three dots first.</li>
+          <li>Scroll down and tap “Add to Home Screen”. If it shows “Open as Web App”, leave that on. Tap “Add”.</li>
+          <li>From now on, open it from its new icon.</li>
+        </ol>
+        <p class="fine">Needs iOS or iPadOS 16.4 or newer. It is a web app: no download, no App Store, and it works without internet after the first time. It can’t remind you or measure screen time. You can also use it in Safari, but Safari may clear your records after about a week without use, so make an account.</p>
+        <p class="fine">It opens in current browsers on a Mac or Linux computer too.</p>
       </article>
     </div>
     <details>
       <summary>Updating, moving and removing</summary>
       <p><strong>Updating:</strong> download the newer version here and install it over the old one. Your records stay.</p>
-      <p><strong>Second device:</strong> make an account under You, Your devices and sync. Then sign in on the other device and type the code it asks for.</p>
+      <p><strong>Second device:</strong> make an account under You, Account and devices. Then sign in on the other device, and say yes on the first one when both show the same number.</p>
       <p><strong>Removing:</strong> on Android, removing the app removes its records from the phone. On Windows, you are asked whether to delete them. Your account, if you made one, is deleted inside the app.</p>
+    </details>
+    <details>
+      <summary>Losing a password or a device</summary>
+      <p><strong>Your password:</strong> choose “I forgot my password” when signing in, and a code comes by email.</p>
+      <p><strong>A new device:</strong> your records are locked, so it needs a yes from a device you already use, or your account code.</p>
+      <p><strong>Every device at once:</strong> only the account code opens your records then. The app shows it after you make an account. Write it on paper. Nobody can replace it, and we can’t either.</p>
+      <p><strong>Without an account:</strong> your records are on that one device only. Keep a backup elsewhere, with its recovery code.</p>
+    </details>
+    <details id="news">
+      <summary>New in this version</summary>
+      <ul>
+        <li>Your habits stand higher on Today, and a new habit takes one line.</li>
+        <li>The whole aim of a habit can be logged in one tap.</li>
+        <li>Companion is switched on in one step, and needs no key.</li>
+        <li>A new device is let in with a yes on an older one, instead of a long code. The code can be copied.</li>
+        <li>The look follows the time of day: light, warm from 4 PM, dark from 8 PM.</li>
+        <li>There is a first web app for iPhone and iPad.</li>
+        <li>Settings are in clearer groups, and there is an address for help.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Known limits</summary>
+      <ul>
+        <li>On Windows, reminders appear only while the app is open.</li>
+        <li>On an iPhone or iPad there are no reminders and no screen time, and Safari can clear records that are in no account.</li>
+        <li>It doesn’t read other calendars, such as Google or Outlook.</li>
+        <li>Companion answers up to 20 questions a day for each account, and can be wrong.</li>
+        <li>The code by email for a forgotten password is new and has not been tried with a real email yet. If none comes, write to us.</li>
+        <li>The app is in English only.</li>
+        <li>The online part runs on free services and can pause. The app on your device goes on working.</li>
+      </ul>
     </details>
     <details>
       <summary>Checking that the file is the right one</summary>
       <p>These are the SHA-256 fingerprints of this version.</p>
-      <p class="code">LifeCompanionBeta-2.0.0-beta.1.apk<br>4d93ae2966c7c4d712e2eb83b5c2cdbbeccb9e07ee4e058f542669a27b6a974e</p>
-      <p class="code">LifeCompanionBeta-Setup-2.0.0-beta.1.exe<br>dfecf7432ee28792b2f8155b8cbcaff3fe6e305813c02671ab71bfb97cf49361</p>
+      <p class="code">LifeCompanionBeta-2.0.0-beta.3.apk<br>d340e3a302d2660199bc08487355d5d4d6d4b1a19bbdf674e5bb7ade9a37d62a</p>
+      <p class="code">LifeCompanionBeta-Setup-2.0.0-beta.3.exe<br>f1acd33929af3a5bd19e4a4132e73d47d581fbe19df0d13890dccc79c9b670ea</p>
     </details>
   </section>
 
   <section class="wide" aria-labelledby="help">
     <h2 id="help">Help, and telling us what is wrong</h2>
-    <p>In the app, open You, About, Send feedback. Without an account, write on the <a href="https://github.com/malekyasar963/life-companion-beta/issues">public page</a>. Everyone can read that one, so please leave personal things out.</p>
-    <p>This is a test version. It can have faults, so keep a backup of anything that matters: You, Backups.</p>
+    <p>Write to <a href="mailto:lifecompanion.beta@gmail.com">lifecompanion.beta@gmail.com</a>, or in the app open You, Send feedback. Only the person who runs the beta reads it. Never send your password or a code.</p>
+    <p>This is a test version. It can have faults, so keep a backup of anything that matters, and a copy of it somewhere other than your device: You, Backups.</p>
   </section>
 </main>
 <footer class="wide">
-  <p>Life Companion beta 2.0.0-beta.1</p>
+  <p>Life Companion beta 2.0.0-beta.3</p>
   <p><a href="privacy.html">Privacy policy</a> <a href="terms.html">Terms of use</a> <a href="font/OFL.txt">Font licence</a></p>
 </footer>
 <script src="site.js"></script>
