@@ -12,7 +12,7 @@
 <header class="sky"><nav class="wide" aria-label="Page"><span class="brand"><img src="img/icon.png" width="40" height="40" alt="">Life Companion <em>Beta</em></span><a href="./">Download</a></nav></header>
 <main class="wide text">
 <h1>Privacy policy</h1>
-<p>Life Companion beta. Last changed on 27 December 2026.</p>
+<p>Life Companion beta. Last changed on 29 December 2026.</p>
 <h2>In short</h2>
 <ul><li>The app works without an account. Then your records stay on your device, encrypted.</li><li>With an account, your records are locked on your device before they are sent. Nobody else can read them, and that includes the people who run this beta.</li><li>Companion, the AI part, is off until you switch it on. You choose what it may read, and private items are never sent to it.</li><li>There is no advertising, no tracking of how you use the app, and nothing is sold.</li></ul>
 <h2>Who runs this</h2>
@@ -20,7 +20,7 @@
 <h2>What stays on your device</h2>
 <p>Habits, goals, tasks, notes, diary entries, screen time and settings are kept in an encrypted file on your device. The key is held by the device’s own protected storage.</p>
 <p>The app also makes a locked backup on the device once a day and keeps the last 14. It goes nowhere else unless you save a copy yourself. It includes private items, and opens only with the recovery code shown under You, Backups. An export is different: it is an ordinary file that anyone who has it can read. Private items are left out of it unless you choose otherwise.</p>
-<p>Private items need your fingerprint, face or device PIN to be shown. A habit that you only leave off Today is not locked.</p>
+<p>Private items need your fingerprint, face or device PIN to be shown. Where a device can’t ask for those, they need a PIN you choose in the app. The password of your account, if you allow it, and the recovery code open them too. Before a PIN is used, the app has you write down the recovery code and checks two parts of it. Going back to a backup that touches private items asks for one of these as well, and leaves the PIN you have now as it is. If an older backup holds private items from before that PIN, it opens only with something you already had at that time, such as the recovery code you wrote down. A habit that you only leave off Today is not locked.</p>
 <h2>In a browser</h2>
 <p>On an iPhone, an iPad or in another browser, Life Companion is a web app. Your records are locked and kept in that browser, and work without internet. A browser has no key storage as strong as the one Android and Windows give to apps: somebody who can use your unlocked browser can open the app. Don’t use it on a shared device.</p>
 <p>A browser can lose what it keeps: when you clear its website data, remove the app from the Home Screen, run out of space, or, in Safari, don’t open the page for about a week. An account or a copy of a backup protects you from that.</p>
@@ -30,10 +30,19 @@
 <ul><li>your email address, and your password in a form that can’t be turned back into the password;</li><li>your records, locked with a code that only your devices have. The server sees how many there are, how large they are and when they changed, but not what they say;</li><li>when you let a new device in: a short exchange between your two devices, which stops working after ten minutes. It carries the code in a form that only the new device can open;</li><li>a list of your devices: the kind, such as Android or Windows, and when each last connected. The names you give them are locked too. If you remove a device, the number of its sign-in is kept, so that it stays out;</li><li>technical notes that Supabase makes to run its service safely, such as internet addresses and times of sign-in.</li></ul>
 <p>Your password can be renewed with a code sent to your email address. That email is sent with Gmail, Google’s mail service. A new password doesn’t open your records on a new device: that takes a yes from a device you already use, or your account code.</p>
 <p>If you lose all your devices and also the code, the locked records can’t be opened by anyone, not even by us.</p>
-<h2>What Companion sends</h2>
-<p>Companion sends something only when you ask it a question. Then your question goes out with the parts of your records that you allowed and that fit it. Private items, and kinds of records you haven’t allowed, are left out before anything is sent.</p>
-<ul><li>With the shared service, the question passes through our server at Supabase to Groq, an AI company in the United States. We count how many questions each account asks in a day, and don’t keep what was asked or answered. Groq says that it doesn’t normally keep what is sent, but may keep it for up to 30 days to look into faults or misuse.</li><li>With your own key for Groq or Google Gemini, the question goes straight from your device to that company, under your agreement with it.</li></ul>
-<p>Answers can be wrong. They don’t change your records unless you approve a suggestion.</p>
+<h2>AI and privacy: what Companion sends</h2>
+<p>Companion is off until you switch it on, and it sends something only when you ask it a question. Opening it sends nothing.</p>
+<p>### What goes out</p>
+<ul><li>Your question.</li><li>The parts of your records that you allowed and that fit the question. For habits, goals and tasks that means names, targets, days and figures, and why a task was moved only where you allowed it. Of notes and the diary it can be the words you wrote.</li><li>What you had it remember, and the last few questions and answers of the same conversation, where you still allow what they were about.</li></ul>
+<p>Your email address and your name are not added. If you write them in a question or a record, they are part of it.</p>
+<p>### What never goes out</p>
+<ul><li>Private items, and kinds of records you haven’t allowed. They are left out before anything is sent.</li><li>Diary entries saved with “Just save”.</li><li>Questions about plain figures, such as how much is left today. Your device answers these by itself. Practical suggestions from your figures are also put together on your device, even when the AI is asked too.</li></ul>
+<p>### Who gets it</p>
+<ul><li>With the shared service, your question goes through our server at Supabase to Groq, an AI company in the United States. Our server checks your account and counts how many questions each account asks in a day. It doesn’t keep what was asked or answered.</li><li>With your own key for Groq or Google Gemini, it goes straight from your device to that company, under your agreement with it. The key stays in your device’s protected storage. This isn’t offered in a browser.</li></ul>
+<p>### How long it is kept there</p>
+<ul><li>Groq says that it doesn’t normally keep what is sent. It may keep it for up to 30 days, in the United States, to look into faults or misuse, or longer where the law asks for it. With your own Groq key you can switch that off there, under Zero Data Retention.</li><li>On the free plan of Gemini, Google may use what is sent to improve its products, and people may read it. Google asks not to send sensitive or personal things there.</li><li>What has been sent can’t be called back, also when you delete the record later.</li></ul>
+<p>### What you decide</p>
+<ul><li>You choose what Companion may read under You, Companion, and can leave out more for one conversation. Notes and the diary are off until you allow them.</li><li>Switching something off also deletes, for good, what Companion remembered or kept from it.</li><li>A conversation is gone when you close it, unless you keep it.</li><li>Answers can be wrong. They don’t change your records unless you approve a suggestion.</li></ul>
 <h2>Screen time</h2>
 <p>Screen time is off until you switch it on. It counts which apps were open and for how long. It never looks at what is in them, what you type, page titles, addresses or messages.</p>
 <h2>The download page</h2>
