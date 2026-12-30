@@ -13,7 +13,6 @@
     android.classList.remove("main");
     // Apple devices and the rest use the web app.
     const web = get("web");
-    web.hidden = false;
     web.classList.add("main");
     web.parentElement.prepend(web);
   }
