@@ -9,6 +9,10 @@ Life Companion beta. Last changed on 29 December 2026.
 - Companion, the AI part, is off until you switch it on. You choose what it may read, and private items are never sent to it.
 - There is no advertising, no tracking of how you use the app, and nothing is sold.
 
+## App updates
+
+On Android and Windows, the app checks the public GitHub Pages download site for signed update information after setup and periodically while in use. GitHub receives normal connection information including your IP address. No records, account details or device identifiers are included. You can turn automatic checks off under You, About, Check for updates. Installers download only when you choose to update.
+
 ## Who runs this
 
 Life Companion is a small, free beta run by one person, not a company. Write to {{mail}}, or from the app under You, Send feedback. Only the person who runs the beta reads either. The mailbox is with Google, as Gmail. Please leave out what is in your diary, and never send your password or a code.

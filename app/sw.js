@@ -2,7 +2,7 @@
 // and letters. Never records, and never anything from another address, so no
 // sign-in, record or question to Companion passes through here.
 'use strict';
-const VERSION = '2.0.0-beta.13-bd74e14f29b1';
+const VERSION = '2.0.0-beta.14-8b680eecf290';
 const FILES = {
  "app.webmanifest": "sha256-hvTuwXy6jw3lnI0YMyYRfdTz21mT5KVyNNof9OTOJvI=",
  "assets/AssetManifest.bin": "sha256-0b0SFZ4KklH+w5z7xrJjaGUtb9t4X/N7J1WZ1FmjYFE=",
@@ -14,7 +14,7 @@ const FILES = {
  "assets/assets/fonts/OFL-NotoSans.txt": "sha256-zumJL58MyP6ILJ6VN+5qiWIdhu586vcLAuKyscJcBho=",
  "assets/assets/fonts/OFL-Outfit.txt": "sha256-xnY1G/hXa5q6dDzV6qjA5+4NUfgF1yBEe0303bai5BY=",
  "assets/assets/fonts/Outfit.ttf": "sha256-/HKHJz5mkpd24rpU8UT+aZCAvsKfYb9knXDYcUaK6t4=",
- "assets/assets/legal/privacy.txt": "sha256-NznBm+5pH4XLmxc8Uk2FHP0YZwpMv6jHhChfsCdzXOw=",
+ "assets/assets/legal/privacy.txt": "sha256-D7VgjpHGqgDjzyNAuPe85HY3vP+tnk2Hz9aeIeaz1oM=",
  "assets/assets/legal/terms.txt": "sha256-iG2E3+oj1JipXult1WsKSxKhpDjwOc3YxOuOT93/+vQ=",
  "assets/assets/sync_setup.sql": "sha256-si7PNoOTK9st2hGeTLVf4+sRQCktsqbJOCTDbe1vIA0=",
  "assets/fonts/MaterialIcons-Regular.otf": "sha256-MlDi7kJ2P0r2/FNuuFHcYItuoEkNaBpQrCkpuTOZ4es=",
@@ -32,7 +32,7 @@ const FILES = {
  "icons/icon-512.png": "sha256-SJTa1P9WnpOakO9rXHsyEzGIHrE342slARled3VNJII=",
  "icons/maskable-512.png": "sha256-WpYs8vA6lhHSL27NzBdflKJ0iMxU+VD6G/HTEIFtssc=",
  "index.html": "sha256-50RdrhWiMv5icwUlnYdzLzTJeLo/e/6l7+QKcBloGBU=",
- "main.dart.js": "sha256-cy+TS61vy1t7sRkC9UI208vNzucXhuMSOVK9A8xwVp4=",
+ "main.dart.js": "sha256-EfygVl9QqhvW89dTl8e1fVScgFH0gGsYyWFf1UE9ojU=",
  "sqlite3mc.wasm": "sha256-kvTQWpGzqJttaHIM0WxGwaRVwj9KXC5EclnthMFouy8=",
  "start.css": "sha256-6PlF5YPPa08h0eyRmmM/6izFweNlHhqQoNlxO4as+i8="
 };
