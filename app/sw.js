@@ -2,7 +2,7 @@
 // and letters. Never records, and never anything from another address, so no
 // sign-in, record or question to Companion passes through here.
 'use strict';
-const VERSION = '2.0.0-beta.15-9cf8204fd297';
+const VERSION = '2.0.0-beta.16-be24516f2087';
 const FILES = {
  "app.webmanifest": "sha256-hvTuwXy6jw3lnI0YMyYRfdTz21mT5KVyNNof9OTOJvI=",
  "assets/AssetManifest.bin": "sha256-0b0SFZ4KklH+w5z7xrJjaGUtb9t4X/N7J1WZ1FmjYFE=",
@@ -26,13 +26,13 @@ const FILES = {
  "boot.js": "sha256-Vy6znqpj3jZq5zrEHiDRO47l+8vSN7IUnEAsJ/cxz5U=",
  "canvaskit/canvaskit.js": "sha256-Rxm1HI4qTiNxw7NShtsDnv33bc90WfuBC/X8yqIu42w=",
  "canvaskit/canvaskit.wasm": "sha256-88L/Fk8yQhfr4dhJABEOQlwBlfxj806LWN6EKgR+DBw=",
- "engine.js": "sha256-v84Rl8QQyf2FR5Gxe1POHtNHDTnJzSmckFX211ZU4Us=",
+ "engine.js": "sha256-LcgPz5lnjUAHJ2cDdoFHesCESQaGZAtAuNUx+/cBCfQ=",
  "icons/icon-180.png": "sha256-/bs5xTrChwJQ1dM7XZjSgU2FZi6W1l0xIrarlRP6sl0=",
  "icons/icon-192.png": "sha256-1HYNEJRiUpSXVnBpjhrF3qRHvEzXAmYRr+89sAu428Q=",
  "icons/icon-512.png": "sha256-SJTa1P9WnpOakO9rXHsyEzGIHrE342slARled3VNJII=",
  "icons/maskable-512.png": "sha256-WpYs8vA6lhHSL27NzBdflKJ0iMxU+VD6G/HTEIFtssc=",
  "index.html": "sha256-50RdrhWiMv5icwUlnYdzLzTJeLo/e/6l7+QKcBloGBU=",
- "main.dart.js": "sha256-JiusmIwoCNTtexGymhh6EySclBXJTXnXnnMZ/WEXyMQ=",
+ "main.dart.js": "sha256-ws2wHJnMFwTDd9zr924CDe7HzBb1JlRvTJ1Wtq5/5cA=",
  "sqlite3mc.wasm": "sha256-kvTQWpGzqJttaHIM0WxGwaRVwj9KXC5EclnthMFouy8=",
  "start.css": "sha256-6PlF5YPPa08h0eyRmmM/6izFweNlHhqQoNlxO4as+i8="
 };
