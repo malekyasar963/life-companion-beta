@@ -1,8 +1,8 @@
 {
- "version": "2.0.0-beta.14",
- "date": "30 December 2026",
- "apk": "LifeCompanionBeta-2.0.0-beta.14.apk",
- "exe": "LifeCompanionBeta-Setup-2.0.0-beta.14.exe",
- "apk_sha": "ca67e454b7593f8deb7a78b50327eb520f72f66cd4d632d6981583858b709a91",
- "exe_sha": "8361d363c2e13fc460bdcefee56258e59915e052023d4b0b5ba32e4974baad1b"
+ "version": "2.0.0-beta.15",
+ "date": "31 December 2026",
+ "apk": "LifeCompanionBeta-2.0.0-beta.15.apk",
+ "exe": "LifeCompanionBeta-Setup-2.0.0-beta.15.exe",
+ "apk_sha": "cc6e74ba0c7f5a974596684d3b3e99114cf4e0c9553360fb7ecd8176f8f663d2",
+ "exe_sha": "faf808028239d019718d10d551c1b7922e90a86a06bc49ebfc0c62cdf81b80e7"
 }

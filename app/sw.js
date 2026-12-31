@@ -2,7 +2,7 @@
 // and letters. Never records, and never anything from another address, so no
 // sign-in, record or question to Companion passes through here.
 'use strict';
-const VERSION = '2.0.0-beta.14-8b680eecf290';
+const VERSION = '2.0.0-beta.15-9cf8204fd297';
 const FILES = {
  "app.webmanifest": "sha256-hvTuwXy6jw3lnI0YMyYRfdTz21mT5KVyNNof9OTOJvI=",
  "assets/AssetManifest.bin": "sha256-0b0SFZ4KklH+w5z7xrJjaGUtb9t4X/N7J1WZ1FmjYFE=",
@@ -32,7 +32,7 @@ const FILES = {
  "icons/icon-512.png": "sha256-SJTa1P9WnpOakO9rXHsyEzGIHrE342slARled3VNJII=",
  "icons/maskable-512.png": "sha256-WpYs8vA6lhHSL27NzBdflKJ0iMxU+VD6G/HTEIFtssc=",
  "index.html": "sha256-50RdrhWiMv5icwUlnYdzLzTJeLo/e/6l7+QKcBloGBU=",
- "main.dart.js": "sha256-EfygVl9QqhvW89dTl8e1fVScgFH0gGsYyWFf1UE9ojU=",
+ "main.dart.js": "sha256-JiusmIwoCNTtexGymhh6EySclBXJTXnXnnMZ/WEXyMQ=",
  "sqlite3mc.wasm": "sha256-kvTQWpGzqJttaHIM0WxGwaRVwj9KXC5EclnthMFouy8=",
  "start.css": "sha256-6PlF5YPPa08h0eyRmmM/6izFweNlHhqQoNlxO4as+i8="
 };
