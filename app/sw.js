@@ -2,7 +2,7 @@
 // and letters. Never records, and never anything from another address, so no
 // sign-in, record or question to Companion passes through here.
 'use strict';
-const VERSION = '2.0.0-beta.16-be24516f2087';
+const VERSION = '2.0.0-beta.17-974d93248ff1';
 const FILES = {
  "app.webmanifest": "sha256-hvTuwXy6jw3lnI0YMyYRfdTz21mT5KVyNNof9OTOJvI=",
  "assets/AssetManifest.bin": "sha256-0b0SFZ4KklH+w5z7xrJjaGUtb9t4X/N7J1WZ1FmjYFE=",
@@ -14,8 +14,8 @@ const FILES = {
  "assets/assets/fonts/OFL-NotoSans.txt": "sha256-zumJL58MyP6ILJ6VN+5qiWIdhu586vcLAuKyscJcBho=",
  "assets/assets/fonts/OFL-Outfit.txt": "sha256-xnY1G/hXa5q6dDzV6qjA5+4NUfgF1yBEe0303bai5BY=",
  "assets/assets/fonts/Outfit.ttf": "sha256-/HKHJz5mkpd24rpU8UT+aZCAvsKfYb9knXDYcUaK6t4=",
- "assets/assets/legal/privacy.txt": "sha256-D7VgjpHGqgDjzyNAuPe85HY3vP+tnk2Hz9aeIeaz1oM=",
- "assets/assets/legal/terms.txt": "sha256-iG2E3+oj1JipXult1WsKSxKhpDjwOc3YxOuOT93/+vQ=",
+ "assets/assets/legal/privacy.txt": "sha256-ueYcGvGGLB4PiXeQPyBMsvy0+/Rlt+fB9enCNBk+Se8=",
+ "assets/assets/legal/terms.txt": "sha256-PTdeKBEbjv4sDn0QOwwlePf7fyEiQltwToCH5krV/n8=",
  "assets/assets/sync_setup.sql": "sha256-si7PNoOTK9st2hGeTLVf4+sRQCktsqbJOCTDbe1vIA0=",
  "assets/fonts/MaterialIcons-Regular.otf": "sha256-MlDi7kJ2P0r2/FNuuFHcYItuoEkNaBpQrCkpuTOZ4es=",
  "assets/fonts/fallback/Roboto-Regular.ttf": "sha256-eehRQEZX2sIQaz0irSVtR4JKmldlRY7bcskQKkWBbZU=",
@@ -32,7 +32,7 @@ const FILES = {
  "icons/icon-512.png": "sha256-SJTa1P9WnpOakO9rXHsyEzGIHrE342slARled3VNJII=",
  "icons/maskable-512.png": "sha256-WpYs8vA6lhHSL27NzBdflKJ0iMxU+VD6G/HTEIFtssc=",
  "index.html": "sha256-50RdrhWiMv5icwUlnYdzLzTJeLo/e/6l7+QKcBloGBU=",
- "main.dart.js": "sha256-ws2wHJnMFwTDd9zr924CDe7HzBb1JlRvTJ1Wtq5/5cA=",
+ "main.dart.js": "sha256-+LgawHaH4gIOv7/N5gvpryDctWWSq96KljpRAWrkqoY=",
  "sqlite3mc.wasm": "sha256-kvTQWpGzqJttaHIM0WxGwaRVwj9KXC5EclnthMFouy8=",
  "start.css": "sha256-6PlF5YPPa08h0eyRmmM/6izFweNlHhqQoNlxO4as+i8="
 };

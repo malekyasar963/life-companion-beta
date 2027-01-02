@@ -33,4 +33,4 @@ You can stop at any time: delete your account in the app and remove the app. We 
 
 ## Contact
 
-Write to {{mail}}, or from the app under You, Send feedback.
+Write to {{mail}}, or from the app under More or Settings, Send feedback.

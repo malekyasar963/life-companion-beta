@@ -1,6 +1,6 @@
 # Privacy policy
 
-Life Companion beta. Last changed on 29 December 2026.
+Life Companion beta. Last changed on 2 January 2027.
 
 ## In short
 
@@ -11,17 +11,17 @@ Life Companion beta. Last changed on 29 December 2026.
 
 ## App updates
 
-On Android and Windows, the app checks the public GitHub Pages download site for signed update information after setup and periodically while in use. GitHub receives normal connection information including your IP address. No records, account details or device identifiers are included. You can turn automatic checks off under You, About, Check for updates. Installers download only when you choose to update.
+On Android and Windows, the app checks the public GitHub Pages download site for signed update information after setup and periodically while in use. GitHub receives normal connection information including your IP address. No records, account details or device identifiers are included. You can turn automatic checks off under More or Settings, About and problem details, Check for updates. Installers download only when you choose to update.
 
 ## Who runs this
 
-Life Companion is a small, free beta run by one person, not a company. Write to {{mail}}, or from the app under You, Send feedback. Only the person who runs the beta reads either. The mailbox is with Google, as Gmail. Please leave out what is in your diary, and never send your password or a code.
+Life Companion is a small, free beta run by one person, not a company. Write to {{mail}}, or from the app under More or Settings, Send feedback. Only the person who runs the beta reads either. The mailbox is with Google, as Gmail. Please leave out what is in your diary, and never send your password or a code.
 
 ## What stays on your device
 
 Habits, goals, tasks, notes, diary entries, screen time and settings are kept in an encrypted file on your device. The key is held by the device’s own protected storage. 
 
-The app also makes a locked backup on the device once a day and keeps the last 14. It goes nowhere else unless you save a copy yourself. It includes private items, and opens only with the recovery code shown under You, Backups. An export is different: it is an ordinary file that anyone who has it can read. Private items are left out of it unless you choose otherwise.
+The app also makes a locked backup on the device once a day and keeps the last 14. It goes nowhere else unless you save a copy yourself. It includes private items, and opens only with the recovery code shown under More or Settings, Backup & restore. An export is different: it is an ordinary file that anyone who has it can read. Private items are left out of it unless you choose otherwise.
 
 Private items need your fingerprint, face or device PIN to be shown. Where a device can’t ask for those, they need a PIN you choose in the app. The password of your account, if you allow it, and the recovery code open them too. Before a PIN is used, the app has you write down the recovery code and checks two parts of it. Going back to a backup that touches private items asks for one of these as well, and leaves the PIN you have now as it is. If an older backup holds private items from before that PIN, it opens only with something you already had at that time, such as the recovery code you wrote down. A habit that you only leave off Today is not locked.
 
@@ -78,7 +78,7 @@ Your email address and your name are not added. If you write them in a question 
 
 ### What you decide
 
-- You choose what Companion may read under You, Companion, and can leave out more for one conversation. Notes and the diary are off until you allow them.
+- You choose what Companion may read under More or Settings, Companion permissions and memory, and can leave out more for one conversation. Notes and the diary are off until you allow them.
 - Switching something off also deletes, for good, what Companion remembered or kept from it.
 - A conversation is gone when you close it, unless you keep it.
 - Answers can be wrong. They don’t change your records unless you approve a suggestion.
@@ -105,8 +105,8 @@ We keep no safety copy of your account ourselves. Please don’t let the online 
 
 ## Your choices
 
-- See and change your records in the app at any time, and take them with you under You, Export.
-- Remove a device from your account under You, Account and devices.
+- See and change your records in the app at any time, and take them with you under More or Settings, Export your data.
+- Remove a device from your account under More or Settings, Account & sync.
 - Delete your account there too. That deletes the locked records, the list of devices, the counts and your feedback online. The records on your devices stay until you remove the app. On Windows you are then asked whether to delete them too.
 - Switch Companion, screen time and sync off whenever you like.
 
